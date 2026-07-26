@@ -1,4 +1,0 @@
-this is the fbug fix 1
-
-
-echo Updated Bug Fix 1 >> bug_fix_1.txt
